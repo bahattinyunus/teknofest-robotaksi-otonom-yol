@@ -27,14 +27,14 @@
 
 ---
 
-## � Vizyon (Lore & Vision)
+##  Vizyon (Lore & Vision)
 > *"Otonomi sadece kod yazmak değil, bir şehre ruh katmaktır."*
 
 Robotaksi projesi, karmaşık şehir dinamiklerini anlamlandıran, etik kurallar çerçevesinde karar veren ve insan hatasını minimize eden bir **"Yapay Zeka Şoförü"** vizyonuyla geliştirilmektedir. Sadece A noktasından B noktasına gitmiyoruz — geleceğin ulaşım mimarisini kodluyoruz.
 
 ---
 
-## �🎯 Görev Tanımı (Mission Directive)
+## 🎯 Görev Tanımı (Mission Directive)
 **TEKNOFEST Robotaksi Binek Otonom Araç Yarışması**, şehir içi trafik senaryolarında sürücüsüz, güvenli ve kurallara uygun seyahat edebilen otonom araçlar geliştirmeyi hedefler. Bu depo, aracın **algılama**, **planlama**, **yerelleştirme** ve **kontrol** yeteneklerini yöneten merkezi sinir sistemini barındırır.
 
 > **Hedef:** Tam otonom sürüş ile belirlenen rotayı takip etmek, engellerden kaçınmak ve yolcuları güvenle hedefe ulaştırmak.
@@ -148,7 +148,7 @@ src/
 - **Ölçüm Güncelleme:** GNSS → `[x, y]` pozisyon; IMU → `[yaw, ω]` yönelim.
 - **Flat-Earth GNSS Dönüşümü:** İlk fix'i origin olarak alarak ENU koordinatlarına çevirir.
 
-### �️ 3. Planning (Planlama)
+### ️ 3. Planning (Planlama)
 
 | Modül | Algoritma | Özellik |
 |---|---|---|
